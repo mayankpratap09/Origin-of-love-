@@ -1,0 +1,6 @@
+{
+  "name": "The Garden of a Thousand Dreams",
+  "description": "A luminous 3D cinematic showcase presenting six glass-neon fantasy flowers individually against pure black.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
